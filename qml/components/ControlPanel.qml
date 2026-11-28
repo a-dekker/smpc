@@ -48,7 +48,7 @@ DockedPanel {
     Image {
         id: albumImg
         source: coverimageurl
-        height: parent.height
+        height: textColumn.height + (2 * Theme.paddingMedium)
         width: height
         anchors.left: parent.left
         anchors.top: parent.top
