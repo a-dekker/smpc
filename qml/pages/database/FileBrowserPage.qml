@@ -17,11 +17,6 @@ Page {
         model: listmodel
         quickScroll: jollaQuickscroll
         highlightFollowsCurrentItem: true
-        SpeedScroller {
-            listview: fileListView
-            scrollenabled: fastscrollenabled
-            visible: !pulleyTop.active
-        }
         clip: true
         ScrollDecorator {}
 
@@ -72,6 +67,17 @@ Page {
             }
         }
         delegate: FileDelegate {}
+    }
+
+    Item {
+        anchors.fill: parent
+        z: 10
+        SectionScroller {
+            listview: fileListView
+            landscape: false
+            sectionPropertyName: "sectionprop"
+            visible: !pulleyTop.active
+        }
     }
 
     onStatusChanged: {

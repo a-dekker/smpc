@@ -32,6 +32,7 @@ Controller::Controller(QQuickView *viewer, QObject *parent)
     readSettings();
     qmlRegisterType<MpdArtist>();
     qmlRegisterType<MpdAlbum>();
+    qmlRegisterType<MpdFileEntry>();
     qmlRegisterType<ServerProfile>();
     qRegisterMetaType<MpdAlbum>("MpdAlbum");
     qRegisterMetaType<MpdArtist>("MpdArtist");

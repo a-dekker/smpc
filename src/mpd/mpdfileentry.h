@@ -9,6 +9,7 @@ class MpdFileEntry : public QObject
 {
     Q_OBJECT
     Q_PROPERTY(QString name READ getName NOTIFY changed )
+    Q_PROPERTY(QString sectionprop READ getSection NOTIFY changed )
     Q_PROPERTY(QString prepath READ getPrePath NOTIFY changed )
     Q_PROPERTY(bool isFile READ isFile NOTIFY changed )
     Q_PROPERTY(bool isDirectory READ isDirectory NOTIFY changed )
